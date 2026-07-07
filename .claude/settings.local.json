@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__wonder__get_element_code"
+    ]
+  }
+}
